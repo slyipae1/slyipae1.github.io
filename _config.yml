@@ -5,50 +5,50 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve -l -H localhost`. If you change this file, please restart the 
 # server process.
-
+#I am now a year 4 undergraduate student at the Hong Kong University of Science and Technology (HKUST). I am pursuing a major in Data Science and Technology (DSCT), with an additional major in Computer Science (COSC).
 # Basic Site Settings
 locale                   : "en-US"
 title                    : "Sau Lai YIP (Sherry)"
 title_separator          : "-"
 name                     : &name "Sau Lai YIP (Sherry) 葉秀麗"
-description              : &description "I am now a year 4 undergraduate student at the Hong Kong University of Science and Technology (HKUST). I am pursuing a major in Data Science and Technology (DSCT), with an additional major in Computer Science (COSC)."
-url                      : https://slyipae1.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "UG Y4 at HKUST"
+url                      : https://slyip.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/.github.io"
+repository               : "slyipae1/slyip.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  avatar           : "profile_img.jpg"
+  name             : "Sau Lai YIP (Sherry) 葉秀麗"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "UG Y4 at HKUST. Major in DSCT & COSC"
+  location         : "Hong Kong"
+  employer         : "Hong Kong University of Science and Technology (HKUST)"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "slyipae@connect.ust.hk" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : # URL
   impactstory      : # URL
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid            : # URL
   semantic         : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : # URL
   researchgate     : # URL
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "slyipae1"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -281,7 +281,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: 	Asia/Hong_Kong # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
