@@ -9,6 +9,8 @@ redirect_from:
 
 I am a year 4 undergraduate student at the Hong Kong University of Science and Technology (HKUST). I am pursuing a major in Data Science and Technology (DSCT), with an additional major in Computer Science (COSC).
 
+Here is my CV: [CV](https://slyipae1.github.io/files/CV.pdf)
+
 ## Education
 - Hong Kong University of Science and Technology, 2021~
   - Bachelor of Science in Data Science and Technology
@@ -34,14 +36,14 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - Main contributions: 
   - Designed a pipeline to parse medical books and construct visual question-answering benchmark
   - Developing a classifier to classify medical figures based on modality and anatomy
-- Here is a progress poster presented on the course LANG4030: [FYP Progress Poster](https://slyip.github.io/files/FYP_Progress_Poster.png)
+- Here is a progress poster presented on the course LANG4030: [FYP Progress Poster](https://slyipae1.github.io/files/FYP_Progress_Poster.png)
 
 ### UROP / Undergraduate Research Opportunities Program (ongoing)
 - UROP title: Knowledge Discovery over Database
 - project title: **VQL debugger with Code-LLM and Optimization Strategies**
 - Here are my two progress reports submitted to UROP:
-    - [UROP1100 Report_2024summer.pdf](https://slyip.github.io/files/UROP1100_Report_2024summer.pdf)
-    - [UROP2100 Report_2024fall.pdf](https://slyip.github.io/files/UROP2100_Report_2024fall.pdf)
+    - [UROP1100 Report_2024summer.pdf](https://slyipae1.github.io/files/UROP1100_Report_2024summer.pdf)
+    - [UROP2100 Report_2024fall.pdf](https://slyipae1.github.io/files/UROP2100_Report_2024fall.pdf)
 
 ### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Interns
 #### Topic modelling web tool (EN version)

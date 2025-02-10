@@ -2,6 +2,4 @@
 main:
   - title: "Publications"
     url: /publications/ 
-    
-  - title: "CV"
-    url: https://slyip.github.io/files/CV.pdf
+
