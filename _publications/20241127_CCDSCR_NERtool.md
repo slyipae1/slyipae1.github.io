@@ -1,5 +1,5 @@
 ---
-title: "<Presentaton only> Student-powered DS CoLab project in HKUST Library: Develop a Chinese Named-Entity Recognition (NER) tool within one semester from the ground up"
+title: "Student-powered DS CoLab project in HKUST Library: Develop a Chinese Named-Entity Recognition (NER) tool within one semester from the ground up <Presentaton only> "
 excerpt: 'This presentation is about a Chinese named entity recognition web tool.'
 date: 2024-11-27
 venue: '15th Conference on Cooperative Development and Sharing of Chinese Resources (CCDSCR)'

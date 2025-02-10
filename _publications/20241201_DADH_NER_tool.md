@@ -1,5 +1,5 @@
 ---
-title: "Student-powered DS CoLab project in HKUST Library: Develop a Chinese Named-Entity Recognition (NER) tool within one semester from the ground up"
+title: "Student-powered DS CoLab project in HKUST Library: Develop a Chinese Named-Entity Recognition (NER) tool within one semester from the ground up <Paper & Presentation>"
 excerpt: 'This paper is about a Chinese named entity recognition web tool.'
 date: 2024-12-01
 venue: '15th International Conference of Digital Archives and Digital Humanities (DADH)'
