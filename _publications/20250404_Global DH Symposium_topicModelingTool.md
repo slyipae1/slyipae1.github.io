@@ -1,5 +1,5 @@
 ---
-title: "From Challenges to Solutions: Insights from Our Journey of Developing a Topic Modeling Tool for English and Chinese (Scheduled)"
+title: "<Presentation only> From Challenges to Solutions: Insights from Our Journey of Developing a Topic Modeling Tool for English and Chinese (Coming soon)"
 excerpt: 'This presentation will be about a Chinese and a English topic modeling web tool.'
 date: 2025-04-04
 venue: 'Global Digital Humanities Symposium 2025'
