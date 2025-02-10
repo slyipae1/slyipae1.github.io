@@ -44,6 +44,9 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - Here are my two progress reports submitted to UROP:
     - [UROP1100 Report_2024summer.pdf](https://slyipae1.github.io/files/UROP1100_Report_2024summer.pdf)
     - [UROP2100 Report_2024fall.pdf](https://slyipae1.github.io/files/UROP2100_Report_2024fall.pdf)
+- Here are the application materials to be submitted for the Kerry Holdings Limited Undergraduate Research Opportunities Program Award 2025:
+  - [Research report(refining)](https://slyipae1.github.io/files/UROP_Award_Report.pdf)
+  - [Poster(refining)](https://slyipae1.github.io/files/UROP_Award_Poster.PNG)
 
 ### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic modelling web tool (EN version)
 - Presentation proposal accepted to [Global Digital Humanities Symposium 2025](https://msuglobaldh.org/)! Here is our proposal: [proposal](https://msuglobaldh.org/abstracts#yip-wang)
