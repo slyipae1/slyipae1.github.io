@@ -45,12 +45,11 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
     - [UROP1100 Report_2024summer.pdf](https://slyipae1.github.io/files/UROP1100_Report_2024summer.pdf)
     - [UROP2100 Report_2024fall.pdf](https://slyipae1.github.io/files/UROP2100_Report_2024fall.pdf)
 
-### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Interns
-#### Topic modelling web tool (EN version)
+### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic modelling web tool (EN version)
 - Presentation proposal accepted to [Global Digital Humanities Symposium 2025](https://msuglobaldh.org/)! Here is our proposal: [proposal](https://msuglobaldh.org/abstracts#yip-wang)
 - Source code will be released soon!
 
-#### NER web tool
+### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese NER web tool
 - [Paper](http://slyip.github.io/files/DADH2024_paper_HKUST_FINAL_20241024.pdf) accepted and presented at the [15th DADH](https://sites.google.com/view/dadh2024/)
 - Presented at the [15th CCDSCR](https://www.hkpl.gov.hk/tc/extension-activities/ccdscr2024/main-page.html)
 - Check it out here [here](https://library.hkust.edu.hk/ds/project/p001/)!
