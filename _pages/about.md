@@ -47,17 +47,17 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 
 ### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Interns
 #### Topic modelling web tool (EN version)
-- Presentation proposal accepted to [Global Digital Humanities Symposium 2025](https://msuglobaldh.org/)! 
-- Released soon!
+- Presentation proposal accepted to [Global Digital Humanities Symposium 2025](https://msuglobaldh.org/)! Here is our proposal: [proposal](https://msuglobaldh.org/abstracts#yip-wang)
+- Source code will be released soon!
 
 #### NER web tool
-- Paper accepted and presented at the [15th DADH](https://sites.google.com/view/dadh2024/)
+- [Paper](http://slyip.github.io/files/DADH2024_paper_HKUST_FINAL_20241024.pdf) accepted and presented at the [15th DADH](https://sites.google.com/view/dadh2024/)
 - Presented at the [15th CCDSCR](https://www.hkpl.gov.hk/tc/extension-activities/ccdscr2024/main-page.html)
-- Check it out yourself [here](https://library.hkust.edu.hk/ds/project/p001/)!
+- Check it out here [here](https://library.hkust.edu.hk/ds/project/p001/)!
 
 ### DH project
 - **Linguistic analysis of “Zheng He’s Voyages to the Western Sea” 《三寶太監西洋記》**
-- Check it out yourself [here](https://digitalhumanities.hkust.edu.hk/sanbao-zhenghe-voyages/)!
+- Check it out here [here](https://digitalhumanities.hkust.edu.hk/sanbao-zhenghe-voyages/)!
 
 ### Selected Course Projects
 - Study: [Understanding Hallucinations in LLMs: A Graph-Based Reproduction Study](https://github.com/slyipae1/COMP4222-Course-Project)
