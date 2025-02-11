@@ -20,8 +20,8 @@ Here is my CV: [CV](https://slyipae1.github.io/files/CV.pdf)
 ## Research Interests
 My primary interest lies in **Natural Language Processing (NLP)**, particularly in human-centric problems. The following are some areas I have been working on or following out of interest:
 - LLM/LVLMs
-- RAG
 - Databases
+- RAG
 - Document Understanding
 - Medical AI 
 - Graph Neural Network
@@ -40,7 +40,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 
 ### UROP / Undergraduate Research Opportunities Program (ongoing)
 - UROP title: Knowledge Discovery over Database
-- project title: **VQL debugger with Code-LLM and Optimization Strategies**
+- project title: **VQL debugger with Code-LLMs and Optimization Strategies**
 - Here are my two progress reports submitted to UROP:
     - [UROP1100 Report_2024summer.pdf](https://slyipae1.github.io/files/UROP1100_Report_2024summer.pdf)
     - [UROP2100 Report_2024fall.pdf](https://slyipae1.github.io/files/UROP2100_Report_2024fall.pdf)
@@ -68,7 +68,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 
 
 ## Connect with Me
-- Academic Email: [slyipae@connect.ust.hk]
+- Academic email: slyipae@connect.ust.hk
 
 ## Personal Interests
 - 🥾 Hiking
