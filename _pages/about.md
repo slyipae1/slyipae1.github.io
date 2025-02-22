@@ -48,6 +48,10 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - [Research report](https://slyipae1.github.io/files/UROP_Award_Report.pdf)
   - [Poster](https://slyipae1.github.io/files/UROP_Award_Poster.PNG)
 
+### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: AR for Ancient Maps (Ongoing)
+- We are animating some selected ancient maps from the [Library's Special Collections](https://lbezone.hkust.edu.hk/rse/) into 2D and 3D illustrations and applying AR technology to develop an interactive platform for them.
+
+
 ### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic modelling web tool (EN version)
 - Presentation proposal accepted to [Global Digital Humanities Symposium 2025](https://msuglobaldh.org/)! Here is our proposal: [proposal](https://msuglobaldh.org/abstracts#yip-wang)
 - Source code will be released soon!
