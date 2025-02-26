@@ -11,11 +11,15 @@ I am a year 4 undergraduate student at the Hong Kong University of Science and T
 
 Here is my CV: [CV](https://slyipae1.github.io/files/CV.pdf)
 
+---
+
 # Education
 - Hong Kong University of Science and Technology, 2021~
   - Bachelor of Science in Data Science and Technology
   - Bachelor of Computer Science
   - Current CGA 3.931/4.3
+
+---
 
 # Research Interests
 My primary interest lies in **Natural Language Processing (NLP)**, particularly in human-centric problems. The following are some areas I have been working on or following out of interest:
@@ -29,6 +33,8 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - AI Agent
 - Fact-Checking
 - ...
+
+---
 
 # Experiences
 ## UROP / Undergraduate Research Opportunities Program (ongoing)
@@ -55,7 +61,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - Developing the interactive platform using [Mind-AR.js](https://github.com/hiukim/mind-ar-js).
 
 
-## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic modelling web tool (EN version)
+## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic Modelling Web Tool (EN Version)
 - My main contributions:
   - Developed the English version.
   - Main designer of the functionalities.
@@ -63,7 +69,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - The source code will be released soon!
 
 
-## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese NER web tool
+## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese NER Web Tool
 - My main contributions:
   - Main designer and developer of the functionalities.
 - [Paper](http://slyip.github.io/files/DADH2024_paper_HKUST_FINAL_20241024.pdf) accepted and presented at the [15th DADH](https://sites.google.com/view/dadh2024/)
@@ -80,6 +86,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 
 - Software game: [Tom & Jerry Maze Game](https://github.com/charlieop/Comp3111F23G05)
 
+---
 
 # Connect with Me
 - Academic email: slyipae@connect.ust.hk
