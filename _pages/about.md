@@ -36,7 +36,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - Main contributions: 
   - Designed a pipeline to parse medical books and construct visual question-answering benchmark
   - Developing a classifier to classify medical figures based on modality and anatomy
-- Here is a progress poster presented on the course LANG4030: [FYP Progress Poster](https://slyipae1.github.io/files/FYP_Progress_Poster.png)
+- Here is a simplified progress poster presented on the course LANG4030: [FYP Progress Poster](https://slyipae1.github.io/files/FYP_Progress_Poster.png)
 
 ### UROP / Undergraduate Research Opportunities Program (ongoing)
 - UROP title: Knowledge Discovery over Database
@@ -49,7 +49,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - [Poster](https://slyipae1.github.io/files/UROP_Award_Poster.PNG)
 
 ### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: AR for Ancient Maps (Ongoing)
-- We are animating some selected ancient maps from the [Library's Special Collections](https://lbezone.hkust.edu.hk/rse/) into 2D and 3D illustrations and applying AR technology to develop an interactive platform for them.
+- We are animating some selected ancient maps from the [Library's Special Collections](https://lbezone.hkust.edu.hk/rse/) into 2D/3D illustrations and applying AR technology to develop an interactive platform for them.
 
 
 ### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic modelling web tool (EN version)
