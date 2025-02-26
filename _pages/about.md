@@ -51,8 +51,8 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - FYP title: **Large-Scale Vision-Language Models in Medicine**
 - Our group's target: improve medical LVLMs' performance by introducing new data from sources including medical books and medical webpages using a RAG component.
 - My main contributions: 
-  - Designed a pipeline to parse medical books and construct a visual question-answering benchmark
-  - Developing a classifier to classify medical figures based on modality and anatomy
+  - Designed a pipeline to parse medical books.
+  - Constructing a visual question-answering benchmark.
 - Here is a simplified progress poster presented on the course LANG4030: [FYP Progress Poster](https://slyipae1.github.io/files/FYP_Progress_Poster.png)
 
 ## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: AR for Ancient Maps (Ongoing)
@@ -78,7 +78,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 
 
 ## DH Project
-- **Linguistic analysis of “Zheng He’s Voyages to the Western Sea” 《三寶太監西洋記》**
+- Project title: **Linguistic Analysis of “Zheng He’s Voyages to the Western Sea” 《三寶太監西洋記》**
 - Check it out here [here](https://digitalhumanities.hkust.edu.hk/sanbao-zhenghe-voyages/)!
 
 ## Selected Course Projects
