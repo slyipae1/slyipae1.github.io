@@ -37,8 +37,8 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 ---
 
 # Experiences
-## UROP / Undergraduate Research Opportunities Program (ongoing)
-- UROP title: Knowledge Discovery over Database
+## (ongoing) UROP Project: VQL Debugger
+- UROP (Undergraduate Research Opportunities Program) title: Knowledge Discovery over Database
 - project title: **VQL Debugger with Code-LLMs and Optimization Strategies**
 - Here are my two progress reports submitted to UROP:
     - [UROP1100 Report_2024summer.pdf](https://slyipae1.github.io/files/UROP1100_Report_2024summer.pdf)
@@ -47,8 +47,8 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - [Research report](https://slyipae1.github.io/files/UROP_Award_Report.pdf)
   - [Poster](https://slyipae1.github.io/files/UROP_Award_Poster.PNG)
 
-## FYP / Final-Year Project (ongoing)
-- FYP title: **Large-Scale Vision-Language Models in Medicine**
+## (ongoing) FYP: Large-Scale Vision-Language Models in Medicine
+- FYP (Final-Year Project) title: **Large-Scale Vision-Language Models in Medicine**
 - Our group's target: improve medical LVLMs' performance by introducing new data from sources including medical books and medical webpages using a RAG component.
 - My main contributions: 
   - Designed a pipeline to parse medical books.
