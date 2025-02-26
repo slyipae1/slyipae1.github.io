@@ -69,7 +69,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - The source code will be released soon!
 
 
-## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese NER Web Tool
+## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese Named Entity Recognition Web Tool
 - My main contributions:
   - Main designer and developer of the functionalities.
 - [Paper](http://slyip.github.io/files/DADH2024_paper_HKUST_FINAL_20241024.pdf) accepted and presented at the [15th DADH](https://sites.google.com/view/dadh2024/)
