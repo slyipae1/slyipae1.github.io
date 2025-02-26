@@ -39,7 +39,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 # Experiences
 ## UROP / Undergraduate Research Opportunities Program (ongoing)
 - UROP title: Knowledge Discovery over Database
-- project title: **VQL debugger with Code-LLMs and Optimization Strategies**
+- project title: **VQL Debugger with Code-LLMs and Optimization Strategies**
 - Here are my two progress reports submitted to UROP:
     - [UROP1100 Report_2024summer.pdf](https://slyipae1.github.io/files/UROP1100_Report_2024summer.pdf)
     - [UROP2100 Report_2024fall.pdf](https://slyipae1.github.io/files/UROP2100_Report_2024fall.pdf)
