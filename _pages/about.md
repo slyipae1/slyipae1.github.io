@@ -11,16 +11,16 @@ I am a year 4 undergraduate student at the Hong Kong University of Science and T
 
 Here is my CV: [CV](https://slyipae1.github.io/files/CV.pdf)
 
-## Education
+# Education
 - Hong Kong University of Science and Technology, 2021~
   - Bachelor of Science in Data Science and Technology
   - Bachelor of Computer Science
-  - Currect CGA 3.931/4.3
+  - Current CGA 3.931/4.3
 
-## Research Interests
+# Research Interests
 My primary interest lies in **Natural Language Processing (NLP)**, particularly in human-centric problems. The following are some areas I have been working on or following out of interest:
-- LLM/LVLMs
 - Databases
+- LLM/LVLMs
 - RAG
 - Document Understanding
 - Medical AI 
@@ -30,15 +30,8 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
 - Fact-Checking
 - ...
 
-## Experiences
-### FYP / Final-Year Project (ongoing)
-- FYP title: **Large-Scale Vision-Language Models in Medicine**
-- Main contributions: 
-  - Designed a pipeline to parse medical books and construct visual question-answering benchmark
-  - Developing a classifier to classify medical figures based on modality and anatomy
-- Here is a simplified progress poster presented on the course LANG4030: [FYP Progress Poster](https://slyipae1.github.io/files/FYP_Progress_Poster.png)
-
-### UROP / Undergraduate Research Opportunities Program (ongoing)
+# Experiences
+## UROP / Undergraduate Research Opportunities Program (ongoing)
 - UROP title: Knowledge Discovery over Database
 - project title: **VQL debugger with Code-LLMs and Optimization Strategies**
 - Here are my two progress reports submitted to UROP:
@@ -48,33 +41,50 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - [Research report](https://slyipae1.github.io/files/UROP_Award_Report.pdf)
   - [Poster](https://slyipae1.github.io/files/UROP_Award_Poster.PNG)
 
-### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: AR for Ancient Maps (Ongoing)
+## FYP / Final-Year Project (ongoing)
+- FYP title: **Large-Scale Vision-Language Models in Medicine**
+- Our group's target: improve medical LVLMs' performance by introducing new data from sources including medical books and medical webpages using a RAG component.
+- My main contributions: 
+  - Designed a pipeline to parse medical books and construct a visual question-answering benchmark
+  - Developing a classifier to classify medical figures based on modality and anatomy
+- Here is a simplified progress poster presented on the course LANG4030: [FYP Progress Poster](https://slyipae1.github.io/files/FYP_Progress_Poster.png)
+
+## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: AR for Ancient Maps (Ongoing)
 - We are animating some selected ancient maps from the [Library's Special Collections](https://lbezone.hkust.edu.hk/rse/) into 2D/3D illustrations and applying AR technology to develop an interactive platform for them.
+- My main contributions: 
+  - Developing the interactive platform using [Mind-AR.js](https://github.com/hiukim/mind-ar-js).
 
 
-### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic modelling web tool (EN version)
+## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Topic modelling web tool (EN version)
+- My main contributions:
+  - Developed the English version.
+  - Main designer of the functionalities.
 - Presentation proposal accepted to [Global Digital Humanities Symposium 2025](https://msuglobaldh.org/)! Here is our proposal: [proposal](https://msuglobaldh.org/abstracts#yip-wang)
-- Source code will be released soon!
+- The source code will be released soon!
 
-### [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese NER web tool
+
+## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese NER web tool
+- My main contributions:
+  - Main designer and developer of the functionalities.
 - [Paper](http://slyip.github.io/files/DADH2024_paper_HKUST_FINAL_20241024.pdf) accepted and presented at the [15th DADH](https://sites.google.com/view/dadh2024/)
 - Presented at the [15th CCDSCR](https://www.hkpl.gov.hk/tc/extension-activities/ccdscr2024/main-page.html)
 - Check it out here [here](https://library.hkust.edu.hk/ds/project/p001/)!
 
-### DH project
+
+## DH Project
 - **Linguistic analysis of “Zheng He’s Voyages to the Western Sea” 《三寶太監西洋記》**
 - Check it out here [here](https://digitalhumanities.hkust.edu.hk/sanbao-zhenghe-voyages/)!
 
-### Selected Course Projects
+## Selected Course Projects
 - Study: [Understanding Hallucinations in LLMs: A Graph-Based Reproduction Study](https://github.com/slyipae1/COMP4222-Course-Project)
 
 - Software game: [Tom & Jerry Maze Game](https://github.com/charlieop/Comp3111F23G05)
 
 
-## Connect with Me
+# Connect with Me
 - Academic email: slyipae@connect.ust.hk
 
-## Personal Interests
+# Personal Interests
 - 🥾 Hiking
 - 🏃 Jogging
 - 🏊 Swimming
