@@ -67,7 +67,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - Developed the English version.
   - Main designer of the functionalities.
 - Presentation proposal accepted to [Global Digital Humanities Symposium 2025](https://msuglobaldh.org/)! Here is our proposal: [proposal](https://msuglobaldh.org/abstracts#yip-wang)
-- The source code will be released soon!
+- Check it out [here](https://library.hkust.edu.hk/ds/project/p003/)!
 
 
 ## [HKUST DS CoLab](https://library.hkust.edu.hk/ds/ds-colab/) Intern: Chinese Named Entity Recognition Web Tool
@@ -76,7 +76,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - Main designer and developer of the functionalities.
 - [Paper](http://slyip.github.io/files/DADH2024_paper_HKUST_FINAL_20241024.pdf) accepted and presented at the [15th DADH](https://sites.google.com/view/dadh2024/)
 - Presented at the [15th CCDSCR](https://www.hkpl.gov.hk/tc/extension-activities/ccdscr2024/main-page.html)
-- Check it out here [here](https://library.hkust.edu.hk/ds/project/p001/)!
+- Check it out [here](https://library.hkust.edu.hk/ds/project/p001/)!
 
 
 ## DH Project
@@ -87,7 +87,7 @@ My primary interest lies in **Natural Language Processing (NLP)**, particularly 
   - Analyzed the novel using part-of-speech and N-gram patterns.
   - Conducted research on the locations on the voyage routine.
   - Visualized the the relationship among the characters with a network graph.
-- Check it out here [here](https://digitalhumanities.hkust.edu.hk/sanbao-zhenghe-voyages/)!
+- Check it out [here](https://digitalhumanities.hkust.edu.hk/sanbao-zhenghe-voyages/)!
 
 ## Selected Course Projects
 - Study: [Understanding Hallucinations in LLMs: A Graph-Based Reproduction Study](https://github.com/slyipae1/COMP4222-Course-Project)
