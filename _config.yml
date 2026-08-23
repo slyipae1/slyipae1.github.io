@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Sau Lai YIP (Sherry)"
 title_separator          : "-"
 name                     : &name "Sau Lai YIP (Sherry) 葉秀麗"
-description              : &description "UG Y4 at HKUST"
+description              : &description "MPhil student in CSE at HKUST"
 url                      : https://slyipae1.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "slyipae1.github.io"
@@ -24,7 +24,7 @@ author:
   avatar           : "profile_img.jpg"
   name             : "Sau Lai YIP (Sherry) 葉秀麗"
   pronouns         : # example: "she/her"  
-  bio              : "UG Y4 at HKUST. Major in DSCT & COSC"
+  bio              : "MPhil student in CSE at HKUST"
   location         : "Hong Kong"
   employer         : 
   uri              : # URL

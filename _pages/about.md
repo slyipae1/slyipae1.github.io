@@ -7,19 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-I am a year 4 undergraduate student at the Hong Kong University of Science and Technology (HKUST). I am pursuing a major in Data Science and Technology (DSCT), with an additional major in Computer Science (COSC). I will start pursuing an MPhil in CSE under the supervision of Prof. [Xiaofang Zhou](https://sites.google.com/view/xiaofang-zhou) in the coming September. 
+I am an MPhil student in Computer Science and Engineering (CSE) at the Hong Kong University of Science and Technology (HKUST), under the supervision of Prof. [Xiaofang Zhou](https://sites.google.com/view/xiaofang-zhou). I received a BSc in Data Science and Technology (DSCT) and Computer Science (COSC) from HKUST with First Class Honours.
 
 Here is my [CV](https://slyipae1.github.io/files/CV.pdf)
 
 ---
 
 # Education
-- Hong Kong University of Science and Technology, 2025.09 ~ 
+- Hong Kong University of Science and Technology, 2025.09 ~ present
   - Master of Philosophy (MPhil) in Computer Science and Engineering
 
-- Hong Kong University of Science and Technology, 2021.09 ~ 2025.06
+- Hong Kong University of Science and Technology, 2021.09 ~ 2025.07
   - Bachelor of Science in Data Science and Technology
   - Bachelor of Computer Science
+  - First Class Honours (GPA: 3.932/4.3; MCGA: 3.944/4.3)
 
 ---
 
@@ -39,19 +40,25 @@ My primary interest lies in **database** and **Natural Language Processing (NLP)
 ---
 
 # Experiences
-## (ongoing) UROP Project: VQL Debugger with Code-LLMs and Optimization Strategies, 2024-2025
+## CSE Research Assistant, HKUST, 2025.06–2025.08
+- Reproduced research papers and developed a demonstration for comparing RAG systems.
+
+## Teaching Assistant, CSE, HKUST, 2026.02–2026.05
+- Course: Design and Analysis of Algorithms
+
+## UROP Project: VQL Debugger with Code-LLMs and Optimization Strategies, 2024.06–2025.06
 - UROP (Undergraduate Research Opportunities Program) title: Knowledge Discovery over Database
 - Selected as one of the finalists in the Kerry Holdings Limited Undergraduate Research Opportunities Program Award 2025. Here are the application materials:
   - [Research report](https://slyipae1.github.io/files/UROP_Award_Report.pdf)
   - [Poster](https://slyipae1.github.io/files/UROP_Award_Poster.PNG)
 
-## FYP: Large-Scale Vision-Language Models in Medicine, 2024-2025
+## FYP: Large-Scale Vision-Language Models in Medicine, 2024.06–2025.06
 - FYP (Final-Year Project) title: **Large-Scale Vision-Language Models in Medicine**
 - Our group's target: improve medical LVLMs' performance by introducing new data from sources including medical books and medical webpages using a RAG component.
 - My main contributions: 
   - Designed a pipeline to parse medical books.
   - Constructed a visual question-answering benchmark.
-  - Submitted a [paper](https://arxiv.org/abs/2506.00855) to NeurIPS 2025
+  - [MedBookVQA paper on arXiv](https://arxiv.org/abs/2506.00855)
 - Here is our materials submitted for nomination of :
   - [Presentation](https://slyipae1.github.io/files/FYP_Award_nominate_Presentation.pptx)
   - [Report](https://slyipae1.github.io/files/FYP_Award_nominate_Report.pdf)
@@ -99,6 +106,11 @@ My primary interest lies in **database** and **Natural Language Processing (NLP)
 
 # Connect with Me
 - Academic email: slyipae@connect.ust.hk
+
+# Awards & Activities
+- Hong Kong University of Science and Technology Academic Achievement Medal, 2025
+- Outstanding Student Helper Award, HKUST Library, 2025
+- Hall Tutor, HKUST UG Hall XIII, 2025.08 ~ present
 
 # Personal Interests
 - 🥾 Hiking
