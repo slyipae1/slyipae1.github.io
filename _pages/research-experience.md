@@ -1,0 +1,73 @@
+---
+title: "Research Experience"
+permalink: /research-experience/
+author_profile: true
+---
+
+<div class="quick-index" markdown="1">
+**Quick index**
+
+- [Data Agents and Database Interfaces](#data-agents-and-database-interfaces)
+- [Structured Query Processing and Retrieval Systems](#structured-query-processing-and-retrieval-systems)
+- [Multimodal Document Understanding](#multimodal-document-understanding)
+</div>
+
+## Data Agents and Database Interfaces
+
+<div class="experience" markdown="1">
+### Data Agent Research
+<p class="meta">Huawei Hong Kong Research Center · Full-time Research Intern · October 2026–Present</p>
+Research on agent harness self-evolution and agent trace management.
+<details open markdown="1"><summary>Research focus</summary>
+
+Ongoing work on data agents, focusing on self-evolution of agent harnesses and management of agent traces.
+</details>
+</div>
+
+<div class="experience" markdown="1">
+### Database-Grounded Ambiguity in NL2SQL
+<p class="meta">HKUST · MPhil Research · September 2025–Present</p>
+Investigating ambiguity involving database columns and values in natural-language-to-SQL interfaces.
+<details open markdown="1"><summary>Research details</summary>
+
+The research explores offline construction of a column-level ambiguity graph, online retrieval from both the graph and database content, and user interaction to clarify ambiguity.
+</details>
+</div>
+
+## Structured Query Processing and Retrieval Systems
+
+<div class="experience" markdown="1">
+### NL2VQL Debugger
+<p class="meta">HKUST · Undergraduate Research Opportunities Program · June 2024–June 2025</p>
+Investigated correction of visualization queries generated from natural language.
+<details markdown="1"><summary>Methods and materials</summary>
+
+Explored clause-level partial correction using Python dictionary representations, CodeT5 fine-tuning for edit-program generation, and retrieval-based few-shot example selection. Finalist, Kerry Holdings UROP Award 2025.
+
+[Research report](/files/UROP_Award_Report.pdf) · [Poster](/files/UROP_Award_Poster.PNG)
+</details>
+</div>
+
+<div class="experience" markdown="1">
+### Approximate Nearest-Neighbor Search and RAG Systems
+<p class="meta">HKUST CSE · Research Assistant · June–August 2025</p>
+Reproduced research and developed a demonstration comparing RAG systems.
+<details markdown="1"><summary>Technical work</summary>
+
+Investigated RaBitQ and extended RaBitQ, GraphRAG systems including LightRAG, HippoRAG2 and HiRAG, and vector databases including Milvus, pgvector and Chroma.
+</details>
+</div>
+
+## Multimodal Document Understanding
+
+<div class="experience" markdown="1">
+### MedBookVQA
+<p class="meta">HKUST · Final Year Project · June 2024–June 2025</p>
+Constructed a medical visual question-answering benchmark from medical books.
+<details markdown="1"><summary>Contributions and materials</summary>
+
+Designed a medical textbook parsing pipeline involving multimodal document structure and layout analysis, and constructed the MedBookVQA benchmark.
+
+[arXiv paper](https://arxiv.org/abs/2506.00855) · [Code](https://github.com/slyipae1/MedBookVQA) · [Dataset](https://huggingface.co/datasets/slyipae1/MedBookVQA) · [FYP report](/files/FYP_Award_nominate_Report.pdf) · [Presentation](/files/FYP_Award_nominate_Presentation.pptx)
+</details>
+</div>

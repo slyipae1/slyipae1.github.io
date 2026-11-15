@@ -1,4 +1,11 @@
-# main links links
 main:
-  - title: "Publications"
-    url: /publications/ 
+  - title: Home
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: Research Experience
+    url: /research-experience/
+  - title: Other Experience
+    url: /other-experience/
+  - title: Extracurricular
+    url: /extracurricular/
