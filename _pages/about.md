@@ -9,7 +9,7 @@ redirect_from:
 
 I am an MPhil student in Computer Science and Engineering at the Hong Kong University of Science and Technology (HKUST), supervised by Prof. [Xiaofang Zhou](https://sites.google.com/view/xiaofang-zhou). My research interests lie at the intersection of database systems and AI, with a particular focus on reliable and self-improving data agents.
 
-My recent academic research investigates database-grounded ambiguity in natural-language-to-SQL interfaces, while my current research internship at Huawei Hong Kong Research Center focuses on agent harness self-evolution and agent trace management.
+My recent academic research investigates database-grounded ambiguity in natural-language-to-SQL interfaces ([preprint](https://arxiv.org/abs/2611.17770)), while my current research internship at Huawei Hong Kong Research Center focuses on agent harness self-evolution and agent trace management.
 
 Previously, I worked on structured query correction, approximate nearest-neighbor retrieval, GraphRAG systems, and multimodal benchmark construction.
 

@@ -15,7 +15,7 @@ author_profile: true
 
 ## Leadership and Mentoring
 
-- Hall Tutor, HKUST Undergraduate Hall XIII · from August 2025.
+- Hall Tutor, HKUST Undergraduate Hall XIII · August 2025–October 2026.
 - Mentor, MAGNET Peer Mentoring Program, HKUST School of Science · 2023/24.
 - Subcommittee member, Mainland Students and Scholars Society, UG, HKUST · September–December 2021.
 

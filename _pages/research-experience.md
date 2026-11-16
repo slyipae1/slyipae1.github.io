@@ -25,12 +25,12 @@ Ongoing work on data agents, focusing on self-evolution of agent harnesses and m
 </div>
 
 <div class="experience" markdown="1">
-### Database-Grounded Ambiguity in NL2SQL
+### Bridge: Database-Grounded Interactive Disambiguation for Text-to-SQL
 <p class="meta">HKUST · MPhil Research · September 2025–Present</p>
 Investigating ambiguity involving database columns and values in natural-language-to-SQL interfaces.
 <details open markdown="1"><summary>Research details</summary>
 
-The research explores offline construction of a column-level ambiguity graph, online retrieval from both the graph and database content, and user interaction to clarify ambiguity.
+Bridge constructs a column ambiguity graph offline and retrieves alternative columns and values using the graph and a value similarity index. These alternatives support ambiguity detection in an iterative clarification protocol. Read the [preprint on arXiv](https://arxiv.org/abs/2611.17770).
 </details>
 </div>
 
