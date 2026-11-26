@@ -70,5 +70,6 @@ Used named entity recognition, part-of-speech and N-gram analysis; researched lo
 
 ## Selected Course Projects
 
+- [Next POI Recommendation with Semantic IDs and User-Pattern Modeling (COMP5331)](https://github.com/slyipae1/COMP5331-Project)
 - [Understanding Hallucinations in LLMs: A Graph-Based Reproduction Study](https://github.com/slyipae1/COMP4222-Course-Project)
 - [Tom & Jerry Maze Game](https://github.com/charlieop/Comp3111F23G05)
