@@ -5,7 +5,6 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve -l -H localhost`. If you change this file, please restart the 
 # server process.
-#I am now a year 4 undergraduate student at the Hong Kong University of Science and Technology (HKUST). I am pursuing a major in Data Science and Technology (DSCT), with an additional major in Computer Science (COSC).
 # Basic Site Settings
 locale                   : "en-US"
 title                    : "Sau Lai YIP (Sherry)"

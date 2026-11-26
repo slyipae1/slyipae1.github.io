@@ -15,12 +15,14 @@ author_profile: true
 ## Data Agents and Database Interfaces
 
 <div class="experience" markdown="1">
-### Data Agent Research
+### Data Agent Research: Harness Self-Evolution
 <p class="meta">Huawei Hong Kong Research Center · Full-time Research Intern · October 2026–Present</p>
-Research on agent harness self-evolution and agent trace management.
+Conducting research on harness self-evolution for the DataAgent framework, focusing on the coordinated evolution of multiple harness components.
 <details open markdown="1"><summary>Research focus</summary>
 
-Ongoing work on data agents, focusing on self-evolution of agent harnesses and management of agent traces.
+I am working on a self-evolution framework for DataAgent, with research directions spanning multiple harness objects, their joint evolution, and an evolution-tree structure for organizing evolution processes. I collaborate closely with the agent trace management and evaluation-and-attribution subgroups, with the goal of integrating trace evidence and evaluation feedback into the evolution framework. This is ongoing research; the integration and its outcomes should not be described as completed.
+
+[DataAgent — public framework](https://gitcode.com/datagallery/dataagent)
 </details>
 </div>
 

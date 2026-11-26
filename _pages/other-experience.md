@@ -20,28 +20,36 @@ author_profile: true
 Designed and developed functionality for a Chinese NER tool for non-technical users.
 <details markdown="1"><summary>Project and presentations</summary>
 
-[Project](https://library.hkust.edu.hk/ds/project/p001/) · [Paper](https://arxiv.org/abs/2503.22967) · [DADH presentation slides](https://www.canva.com/design/DAGese_yDeQ/iB1oZrfPL3FdByq_OhlTLg/edit) · [CCDSCR presentation slides](https://www.canva.com/design/DAGesVtL-D0/-u8Y1mhAtLCDQLynndFVeQ/edit)
+Outputs from this project are a DADH 2024 proceedings paper, an arXiv version of the same work, a DADH presentation, and a separate CCDSCR 2024 presentation.
+
+[Project / institutional record](https://library.hkust.edu.hk/ds-colab/p001) · [Proceedings paper](https://hdl.handle.net/1783.1/148184) · [arXiv version](https://arxiv.org/abs/2503.22967) · [Code](https://github.com/hkust-lib-ds/P001-PUBLIC_Chinese-NER-Tool) · [DADH presentation slides](https://www.canva.com/design/DAGese_yDeQ/iB1oZrfPL3FdByq_OhlTLg/view) · [CCDSCR presentation](https://www.hkpl.gov.hk/en/extension-activities/ccdscr2024/schedule.html)
 </details>
 </div>
 
 <div class="experience" markdown="1">
 ### Topic Modeling Web Tool
 <p class="meta">HKUST Library · Student Intern · 2024</p>
-Designed functionality and developed the English version of a topic modeling tool for non-technical users.
+Contributed to feature and functionality design and developed the English-language version of a topic modeling tool for non-technical users.
 <details markdown="1"><summary>Project and presentation</summary>
 
-Presented at the Global Digital Humanities Symposium 2025. [Project](https://library.hkust.edu.hk/ds/project/p003/) · [Proceedings](https://msuglobaldh.hcommons.org/2025/05/30/from-challenges-to-solutions-insights-from-our-journey-of-developing-a-topic-modeling-tool-for-english-and-chinese/) · [Code](https://github.com/hkust-lib-ds/P003-PUBLIC_English-and-Chinese-Topic-Modeling-Tool)
+Presented online at the Global Digital Humanities Symposium 2025; the abstract and slides are archived online. This is a symposium presentation, not a separately reviewed full paper.
+
+[Project / official record](https://library.hkust.edu.hk/ds-colab/p003) · [Archived contribution](https://msuglobaldh.hcommons.org/2025/05/30/from-challenges-to-solutions-insights-from-our-journey-of-developing-a-topic-modeling-tool-for-english-and-chinese/) · [Slides](https://works.hcommons.org/records/sb0t9-qp319) · [Code](https://github.com/hkust-lib-ds/P003-PUBLIC_English-and-Chinese-Topic-Modeling-Tool)
 </details>
 </div>
 
 <div class="experience" markdown="1">
-### AR for an Ancient Map
+### Tales from a 1493 World Map: Playing with AR
 <p class="meta">HKUST Library · Student Intern · February–June 2025</p>
-Developed an interactive platform using [MindAR.js](https://github.com/hiukim/mind-ar-js). [Project](https://library.hkust.edu.hk/ds/project/p004/)
+Developed an interactive platform using [MindAR.js](https://github.com/hiukim/mind-ar-js).
+<details markdown="1"><summary>Project and materials</summary>
+
+[Project](https://library.hkust.edu.hk/ds-colab/p004) · [Experience article](https://library.hkust.edu.hk/ds-colab/p004/yip-sau-lai-sherry) · [Live map](https://library.hkust.edu.hk/ds/project/p004/map/) · [Code](https://github.com/hkust-lib-ds/P004-PUBLIC_Play-with-AR-on-Antique-map)
+</details>
 </div>
 
 <div class="experience" markdown="1">
-### Linguistic Analysis of Classical Chinese Literature
+### Linguistic Analysis of *Zheng He's Voyages to the Western Sea*
 <p class="meta">HKUST Library · Student Intern · September 2023–January 2024</p>
 Analyzed *Zheng He's Voyages to the Western Sea* and contributed to its interactive website.
 <details markdown="1"><summary>Methods and project</summary>

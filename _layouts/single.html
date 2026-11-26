@@ -36,6 +36,19 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          {% assign pub_year = page.date | default: "1900-01-01" | date: "%Y" %}
+          {% if page.entry_type == 'preprint' %}
+            <p>arXiv preprint · {{ pub_year }}</p>
+          {% elsif page.entry_type == 'conference_paper' %}
+            <p>Conference proceedings{% if page.venue %}, <i>{{ page.venue }}</i>{% endif %}{% unless page.venue contains pub_year %} · {{ pub_year }}{% endunless %}</p>
+          {% elsif page.entry_type == 'presentation' %}
+            <p>Conference / symposium presentation{% if page.venue %}, <i>{{ page.venue }}</i>{% endif %}{% unless page.venue contains pub_year %} · {{ pub_year }}{% endunless %}</p>
+          {% elsif page.venue %}
+            <p><i>{{ page.venue }}</i> · {{ pub_year }}</p>
+          {% else %}
+            <p>{{ pub_year }}</p>
+          {% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
