@@ -56,7 +56,7 @@ Explored clause-level partial correction using Python dictionary representations
 Reproduced research and developed a demonstration comparing RAG systems.
 <details markdown="1"><summary>Technical work</summary>
 
-Investigated RaBitQ and extended RaBitQ, GraphRAG systems including LightRAG, HippoRAG2 and HiRAG, and vector databases including Milvus, pgvector and Chroma.
+Investigated RaBitQ and extended RaBitQ, GraphRAG systems including LightRAG, HippoRAG2 and HiRAG, and vector databases including Milvus, pgvector and Chroma. Public [RAG pipeline comparison demo](https://github.com/slyipae1/rag-comparison-demo) for side-by-side inspection of answers, retrieval traces and stage timings across LLM-only and retrieval-augmented pipelines.
 </details>
 </div>
 
