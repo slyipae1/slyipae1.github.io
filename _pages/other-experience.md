@@ -67,16 +67,3 @@ Used named entity recognition, part-of-speech and N-gram analysis; researched lo
 
 - Student Helper, HKUST Library Common & Media Resources · August 2022–May 2023.
 - Student Helper, HKUST Shaw Auditorium movie nights · August 2022–May 2023.
-
-## Selected Projects
-
-### Course Projects
-
-- [Next POI Recommendation with Semantic IDs and User-Pattern Modeling](https://github.com/slyipae1/COMP5331-Project)
-- [Understanding Hallucinations in LLMs: A Graph-Based Reproduction Study](https://github.com/slyipae1/COMP4222-Course-Project)
-- [Tom & Jerry Maze Game](https://github.com/charlieop/Comp3111F23G05)
-
-### Demos and Tools
-
-- [RAG Pipeline Comparison Demo](https://github.com/slyipae1/rag-comparison-demo)
-- [TabulaCortex: Conversational Spreadsheet-to-Database Analytics](https://github.com/slyipae1/tabulacortex)

@@ -10,6 +10,7 @@ author_profile: true
 - [Data Agents and Database Interfaces](#data-agents-and-database-interfaces)
 - [Structured Query Processing and Retrieval Systems](#structured-query-processing-and-retrieval-systems)
 - [Multimodal Document Understanding](#multimodal-document-understanding)
+- [Selected Projects](#selected-projects)
 </div>
 
 ## Data Agents and Database Interfaces
@@ -73,3 +74,17 @@ Designed a medical textbook parsing pipeline involving multimodal document struc
 [arXiv paper](https://arxiv.org/abs/2506.00855) · [Code](https://github.com/slyipae1/MedBookVQA) · [Dataset](https://huggingface.co/datasets/slyipae1/MedBookVQA) · [FYP report](/files/FYP_Award_nominate_Report.pdf) · [Presentation](/files/FYP_Award_nominate_Presentation.pptx)
 </details>
 </div>
+
+## Selected Projects
+
+### Course Projects
+
+- [Next POI Recommendation with Semantic IDs and User-Pattern Modeling](https://github.com/slyipae1/COMP5331-Project)
+- [Understanding Hallucinations in LLMs: A Graph-Based Reproduction Study](https://github.com/slyipae1/COMP4222-Course-Project)
+- [Tom & Jerry Maze Game](https://github.com/charlieop/Comp3111F23G05)
+
+### Demos and Tools
+
+- [PEARL: Execution-Grounded NL2SQL Ambiguity Resolution Demo](https://github.com/slyipae1/pearl-nl2sql-demo)
+- [RAG Pipeline Comparison Demo](https://github.com/slyipae1/rag-comparison-demo)
+- [TabulaCortex: Conversational Spreadsheet-to-Database Analytics](https://github.com/slyipae1/tabulacortex)

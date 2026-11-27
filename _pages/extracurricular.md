@@ -30,4 +30,4 @@ HKUST Connect activities, 2021–2023: HKUST Tour for Diversity; Summer Science 
 
 ## Personal Interests
 
-Hiking, jogging, swimming, K-pop and reading.
+Hiking, jogging, swimming and reading.
